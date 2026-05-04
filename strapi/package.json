@@ -1,0 +1,22 @@
+{
+  "name": "landscape-strapi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Strapi CMS for GreenScape Landscaping Website",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi"
+  },
+  "dependencies": {
+    "@strapi/strapi": "^5.4.0",
+    "@strapi/plugin-users-permissions": "^5.4.0",
+    "@strapi/plugin-cloud": "^5.4.0",
+    "better-sqlite3": "^11.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  }
+}

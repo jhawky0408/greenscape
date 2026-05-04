@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans bg-dark text-white antialiased;
+  }
+
+  /* Global heading font */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 font-semibold rounded-full transition-all duration-300 text-sm;
+    background-color: #f5a623;
+    color: #0a0a0a;
+  }
+  .btn-primary:hover {
+    background-color: #f9d14d;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-transparent border-2 border-white/30 text-white font-semibold rounded-full hover:bg-white/10 transition-all duration-300 text-sm;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .heading-display {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight;
+  }
+
+  .heading-section {
+    @apply text-2xl md:text-3xl lg:text-4xl font-bold leading-tight;
+  }
+
+  .card-dark {
+    @apply rounded-2xl overflow-hidden;
+    background-color: #1a1a1a;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-white/10 rounded-xl text-white outline-none transition-colors;
+    background-color: #1a1a1a;
+  }
+  .input-field::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+  }
+  .input-field:focus {
+    border-color: #f5a623;
+    box-shadow: 0 0 0 1px #f5a623;
+  }
+
+  .label-field {
+    @apply block text-sm font-medium text-white/70 mb-2;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* AOS animation overrides */
+[data-aos] {
+  pointer-events: auto !important;
+}
+
+
+/* Custom */
+
+.display {
+  letter-spacing: -0.06em;
+}
+
+/* Gradient text utilities */
+.text-gradient {
+  @apply bg-clip-text text-transparent;
+}
+
+.text-gradient-primary {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-400 to-emerald-400;
+}
+
+.text-gradient-gold {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500;
+}
+
+.text-gradient-accent {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-500 to-yellow-500;
+}
